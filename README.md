@@ -57,12 +57,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-05 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-06 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-06 | 0 | 0 | 3 | 0 | 0 | 0 |
-| last180d | 2026-06-08 | 0 | 8 | 5 | 0 | 0 | 8 |
-| 360d | 2025-12-10 | 1 | 11 | 5 | 0 | 0 | 38 |
-| last720d | 2024-12-15 | 2 | 17 | 5 | 7 | 0 | 47 |
+| 30d | 2026-11-06 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-07 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-09-07 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-06-09 | 0 | 7 | 5 | 0 | 0 | 0 |
+| 360d | 2025-12-11 | 1 | 11 | 5 | 0 | 0 | 0 |
+| last720d | 2024-12-16 | 2 | 17 | 5 | 7 | 0 | 47 |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for fanyi lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261205.yml` · 2026-12-05T09:03:05Z._
+_Snapshot: `data/card/261206.yml` · 2026-12-06T08:44:49Z._
