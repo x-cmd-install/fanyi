@@ -47,7 +47,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 1,554 · **Forks**: 147 · **Open issues**: 92 · **Contributors**: 19
+- **Stars**: 1,554 · **Forks**: 146 · **Open issues**: 92 · **Contributors**: 19
 
 ## Totals (cumulative)
 
@@ -57,12 +57,20 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-06 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-07 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-07 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-06-09 | 0 | 7 | 5 | 0 | 0 | 0 |
-| 360d | 2025-12-11 | 1 | 11 | 5 | 0 | 0 | 0 |
-| last720d | 2024-12-16 | 2 | 17 | 5 | 7 | 0 | 47 |
+| 30d | 2026-11-08 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-09 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-09-09 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-06-11 | 0 | 7 | 5 | 0 | 0 | 6 |
+| 360d | 2025-12-13 | 1 | 11 | 5 | 0 | 0 | 38 |
+| last720d | 2024-12-18 | 2 | 17 | 5 | 7 | 0 | 47 |
+
+## Distribution status
+
+Reported by **2** distros on [repology.org](https://repology.org/project/fanyi). **1** are ✅ on the latest upstream release, **0** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Homebrew | `11.0.0` | ✅ latest |
 
 ## Improve this data
 
@@ -73,4 +81,4 @@ Install metadata for fanyi lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261206.yml` · 2026-12-06T08:44:49Z._
+_Snapshot: `data/card/261208.yml` · 2026-12-08T13:07:52Z._
