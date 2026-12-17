@@ -47,7 +47,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 1,555 · **Forks**: 146 · **Open issues**: 92 · **Contributors**: 19
+- **Stars**: 1,554 · **Forks**: 146 · **Open issues**: 92 · **Contributors**: 19
 
 ## Totals (cumulative)
 
@@ -57,12 +57,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-16 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-17 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-17 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-06-19 | 0 | 6 | 5 | 0 | 0 | 4 |
-| 360d | 2025-12-21 | 1 | 11 | 5 | 0 | 0 | 38 |
-| last720d | 2024-12-26 | 2 | 17 | 5 | 7 | 0 | 47 |
+| 30d | 2026-11-17 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-18 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-09-18 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-06-20 | 0 | 6 | 5 | 0 | 0 | 4 |
+| 360d | 2025-12-22 | 1 | 11 | 5 | 0 | 0 | 38 |
+| last720d | 2024-12-27 | 2 | 17 | 5 | 7 | 0 | 47 |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for fanyi lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261216.yml` · 2026-12-16T15:43:12Z._
+_Snapshot: `data/card/261217.yml` · 2026-12-17T10:19:13Z._
