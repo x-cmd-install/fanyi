@@ -26,12 +26,12 @@ Total: **1,318** lines of code across **20** files in the top 5 languages.
 
 ## OpenSSF Scorecard
 
-Overall score: **4.6 / 10**
+Overall score: **4.2 / 10**
 
 Lowest-scoring checks:
 
-- **Packaging** (-1/10) — packaging workflow not detected
 - **Code-Review** (1/10) — Found 1/6 approved changesets -- score normalized to 1
+- **Packaging** (-1/10) — packaging workflow not detected
 - **Maintained** (0/10) — 0 commit(s) and 0 issue activity found in the last 90 days -- score normalized to 0
 
 ## Source
@@ -47,7 +47,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 1,552 · **Forks**: 147 · **Open issues**: 92 · **Contributors**: 19
+- **Stars**: 1,553 · **Forks**: 147 · **Open issues**: 92 · **Contributors**: 19
 
 ## Totals (cumulative)
 
@@ -57,20 +57,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-30 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-31 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-10-01 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-07-03 | 0 | 3 | 5 | 0 | 0 | 1 |
-| 360d | 2026-01-04 | 1 | 11 | 5 | 0 | 0 | 38 |
-| last720d | 2025-01-09 | 2 | 17 | 5 | 7 | 0 | 47 |
-
-## Distribution status
-
-Reported by **3** distros on [repology.org](https://repology.org/project/fanyi). **1** are ✅ on the latest upstream release, **0** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Homebrew | `11.0.0` | ✅ latest |
+| 30d | 2026-12-01 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-11-01 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-10-02 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-07-04 | 0 | 3 | 5 | 0 | 0 | 1 |
+| 360d | 2026-01-05 | 1 | 11 | 5 | 0 | 0 | 38 |
+| last720d | 2025-01-10 | 2 | 17 | 5 | 7 | 0 | 47 |
 
 ## Improve this data
 
@@ -81,4 +73,4 @@ Install metadata for fanyi lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261230.yml` · 2026-12-30T07:20:23Z._
+_Snapshot: `data/card/261231.yml` · 2026-12-31T07:17:53Z._
